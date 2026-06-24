@@ -1,4 +1,9 @@
+<p align="center">
+  <img src="CDA0F8D2-058B-42BD-9CB3-281387524127.gif" width="500">
+</p>
+
 Hey darling ❤️
+
 lucy,, isfp ,, prn: she/her
 
 ! what i enjoy:
