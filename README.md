@@ -1,16 +1,25 @@
-## Hi there 👋
+Hey darling ❤️
+lucy,, isfp ,, prn: she/her
 
-<!--
-**luccyyyyyyy/luccyyyyyyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+! what i enjoy:
 
-Here are some ideas to get you started:
+- play mobile/vidgames
+- drawing
+- sleeps
+- cats
+- talking to people
+- making friends
+- beingsilly n freaky sometimes..
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+dw about int w me,im very chill and i promise im very open up to everyone. im also in multifandom.
+
+! ❌ :
+
+- int with harrasment n attitude
+- taking inpsi or copying
+- 13-
+- tadc/danny/sans or whatever tht fandom is
+- trolls
+
+thats all i could ask for,, smooches 
+
