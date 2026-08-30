@@ -4,7 +4,7 @@
 
 Hey darling ❤️
 
-lucy,, isfp ,, prn: she/her
+lucy,, 19 ,, isfp ,, prn: she/her
 
 ! what i enjoy:
 
@@ -16,7 +16,7 @@ lucy,, isfp ,, prn: she/her
 - making friends
 - beingsilly n freaky sometimes..
 
-dw about int w me,im very chill and i promise im very open up to everyone. im also in multifandom.
+dw about int w me,im very chill and i promise im very open up to everyone unless rude per. im also in multifandom.
 
 ! ❌ :
 
